@@ -2,7 +2,10 @@
 
 ![Signal Social hero](assets/hero.svg)
 
-**Content people stop for, communities that stay.**
+**Content, video and community as a calendar — not daily improvisation.**
+
+> Proof: 19 named agents from Content Strategist to Reels Producer, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
