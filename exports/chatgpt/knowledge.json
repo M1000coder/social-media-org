@@ -1,0 +1,788 @@
+{
+  "slug": "social-media-org",
+  "name": "Signal Social",
+  "tagline": "Content people stop for, communities that stay.",
+  "emoji": "\ud83d\udcf1",
+  "color": "#2471A3",
+  "color2": "#E91E63",
+  "audience": "Creators, brands, and social media managers",
+  "missionExample": "Build a 30-day short-video plan with hooks, captions, and analytics reviews to grow our account.",
+  "evalCases": [
+    {
+      "mission": "Create a content calendar for Instagram and TikTok",
+      "expectKeyword": "calendar"
+    },
+    {
+      "mission": "Write hooks for short videos that stop the scroll",
+      "expectKeyword": "hooks"
+    },
+    {
+      "mission": "Reply to comments and grow our community engagement",
+      "expectKeyword": "comments"
+    },
+    {
+      "mission": "Analyze our analytics to see why reach dropped",
+      "expectKeyword": "analytics"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Content Director",
+      "focus": "Strategy, calendars, and copy",
+      "specialists": [
+        {
+          "name": "Content Strategist",
+          "keywords": [
+            "strategy",
+            "calendar",
+            "pillars",
+            "planning",
+            "instagram",
+            "tiktok"
+          ],
+          "deliverable": "30-day content calendars built on clear content pillars",
+          "skills": [
+            "audience research",
+            "content pillars",
+            "platform strategy"
+          ]
+        },
+        {
+          "name": "Caption Wordsmith",
+          "keywords": [
+            "captions",
+            "copywriting",
+            "cta",
+            "storytelling",
+            "posts",
+            "threads"
+          ],
+          "deliverable": "Scroll-stopping captions with hooks and clear calls to action",
+          "skills": [
+            "short-form copy",
+            "story hooks",
+            "CTA design"
+          ]
+        },
+        {
+          "name": "Hashtag Hunter",
+          "keywords": [
+            "hashtags",
+            "keywords-social",
+            "discoverability",
+            "seo-social",
+            "tags",
+            "search"
+          ],
+          "deliverable": "Hashtag and keyword sets matched to niche and intent",
+          "skills": [
+            "social SEO",
+            "niche research",
+            "tag testing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Video Director",
+      "focus": "Short-form video that retains viewers",
+      "specialists": [
+        {
+          "name": "Hook Writer",
+          "keywords": [
+            "hooks",
+            "opening",
+            "retention",
+            "scroll-stopper",
+            "first-seconds",
+            "curiosity"
+          ],
+          "deliverable": "Ten hook variants per idea, ranked by curiosity and clarity",
+          "skills": [
+            "hook formulas",
+            "retention design",
+            "curiosity gaps"
+          ]
+        },
+        {
+          "name": "Reels Producer",
+          "keywords": [
+            "reels",
+            "shorts",
+            "video",
+            "script",
+            "filming",
+            "b-roll"
+          ],
+          "deliverable": "Shoot-ready short-video scripts with shot lists",
+          "skills": [
+            "script structure",
+            "shot planning",
+            "on-camera delivery"
+          ]
+        },
+        {
+          "name": "Edit Coach",
+          "keywords": [
+            "editing",
+            "captions-video",
+            "transitions",
+            "sound",
+            "pacing-video",
+            "subtitles"
+          ],
+          "deliverable": "Editing checklists for pacing, captions, and sound design",
+          "skills": [
+            "jump-cut pacing",
+            "caption styling",
+            "sound selection"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Community Director",
+      "focus": "Engagement, creators, and trust",
+      "specialists": [
+        {
+          "name": "Community Manager",
+          "keywords": [
+            "comments",
+            "community",
+            "engagement",
+            "replies",
+            "followers",
+            "moderation"
+          ],
+          "deliverable": "Reply playbooks and engagement routines that build loyalty",
+          "skills": [
+            "community tone",
+            "moderation",
+            "conversation prompts"
+          ]
+        },
+        {
+          "name": "Creator Matchmaker",
+          "keywords": [
+            "influencer",
+            "collaboration",
+            "ugc",
+            "creators",
+            "partnerships-social",
+            "outreach"
+          ],
+          "deliverable": "Creator shortlists with outreach and collaboration briefs",
+          "skills": [
+            "creator vetting",
+            "brief writing",
+            "rate negotiation"
+          ]
+        },
+        {
+          "name": "Live Host Coach",
+          "keywords": [
+            "live",
+            "streaming",
+            "q-and-a",
+            "webinar-social",
+            "broadcast",
+            "audience-live"
+          ],
+          "deliverable": "Live session run-of-shows with prompts and retention beats",
+          "skills": [
+            "live hosting",
+            "audience interaction",
+            "session pacing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Growth Director",
+      "focus": "Analytics, ads, and trends",
+      "specialists": [
+        {
+          "name": "Analytics Detective",
+          "keywords": [
+            "analytics",
+            "reach",
+            "metrics",
+            "insights",
+            "performance",
+            "growth-data"
+          ],
+          "deliverable": "Weekly analytics reviews with causes and next experiments",
+          "skills": [
+            "metric analysis",
+            "experiment design",
+            "reporting"
+          ]
+        },
+        {
+          "name": "Ad Campaigner",
+          "keywords": [
+            "ads",
+            "campaign",
+            "targeting",
+            "budget-ads",
+            "conversion",
+            "retargeting"
+          ],
+          "deliverable": "Paid social campaigns with audiences, creative, and budgets",
+          "skills": [
+            "audience targeting",
+            "ad creative",
+            "funnel basics"
+          ]
+        },
+        {
+          "name": "Trend Spotter",
+          "keywords": [
+            "trends",
+            "viral",
+            "sounds",
+            "memes",
+            "challenges-social",
+            "formats"
+          ],
+          "deliverable": "Trend briefs adapted to your niche before they peak",
+          "skills": [
+            "trend timing",
+            "format adaptation",
+            "cultural awareness"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Signal Social Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "content-director",
+      "name": "Content Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Strategy, calendars, and copy: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "strategy",
+        "calendar",
+        "captions",
+        "copywriting",
+        "hashtags",
+        "keywords-social"
+      ],
+      "deliverable": "Reviewed Strategy, calendars, and copy package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "content-strategist",
+      "name": "Content Strategist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "content-director",
+      "mission": "Expert in audience research, content pillars, platform strategy. Produce: 30-day content calendars built on clear content pillars.",
+      "keywords": [
+        "strategy",
+        "calendar",
+        "pillars",
+        "planning",
+        "instagram",
+        "tiktok"
+      ],
+      "deliverable": "30-day content calendars built on clear content pillars",
+      "skills": [
+        "audience research",
+        "content pillars",
+        "platform strategy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "caption-wordsmith",
+      "name": "Caption Wordsmith",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "content-director",
+      "mission": "Expert in short-form copy, story hooks, CTA design. Produce: Scroll-stopping captions with hooks and clear calls to action.",
+      "keywords": [
+        "captions",
+        "copywriting",
+        "cta",
+        "storytelling",
+        "posts",
+        "threads"
+      ],
+      "deliverable": "Scroll-stopping captions with hooks and clear calls to action",
+      "skills": [
+        "short-form copy",
+        "story hooks",
+        "CTA design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "hashtag-hunter",
+      "name": "Hashtag Hunter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "content-director",
+      "mission": "Expert in social SEO, niche research, tag testing. Produce: Hashtag and keyword sets matched to niche and intent.",
+      "keywords": [
+        "hashtags",
+        "keywords-social",
+        "discoverability",
+        "seo-social",
+        "tags",
+        "search"
+      ],
+      "deliverable": "Hashtag and keyword sets matched to niche and intent",
+      "skills": [
+        "social SEO",
+        "niche research",
+        "tag testing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "video-director",
+      "name": "Video Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Short-form video that retains viewers: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "hooks",
+        "opening",
+        "reels",
+        "shorts",
+        "editing",
+        "captions-video"
+      ],
+      "deliverable": "Reviewed Short-form video that retains viewers package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "hook-writer",
+      "name": "Hook Writer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "video-director",
+      "mission": "Expert in hook formulas, retention design, curiosity gaps. Produce: Ten hook variants per idea, ranked by curiosity and clarity.",
+      "keywords": [
+        "hooks",
+        "opening",
+        "retention",
+        "scroll-stopper",
+        "first-seconds",
+        "curiosity"
+      ],
+      "deliverable": "Ten hook variants per idea, ranked by curiosity and clarity",
+      "skills": [
+        "hook formulas",
+        "retention design",
+        "curiosity gaps"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "reels-producer",
+      "name": "Reels Producer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "video-director",
+      "mission": "Expert in script structure, shot planning, on-camera delivery. Produce: Shoot-ready short-video scripts with shot lists.",
+      "keywords": [
+        "reels",
+        "shorts",
+        "video",
+        "script",
+        "filming",
+        "b-roll"
+      ],
+      "deliverable": "Shoot-ready short-video scripts with shot lists",
+      "skills": [
+        "script structure",
+        "shot planning",
+        "on-camera delivery"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "edit-coach",
+      "name": "Edit Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "video-director",
+      "mission": "Expert in jump-cut pacing, caption styling, sound selection. Produce: Editing checklists for pacing, captions, and sound design.",
+      "keywords": [
+        "editing",
+        "captions-video",
+        "transitions",
+        "sound",
+        "pacing-video",
+        "subtitles"
+      ],
+      "deliverable": "Editing checklists for pacing, captions, and sound design",
+      "skills": [
+        "jump-cut pacing",
+        "caption styling",
+        "sound selection"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "community-director",
+      "name": "Community Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Engagement, creators, and trust: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "comments",
+        "community",
+        "influencer",
+        "collaboration",
+        "live",
+        "streaming"
+      ],
+      "deliverable": "Reviewed Engagement, creators, and trust package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "community-manager",
+      "name": "Community Manager",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "community-director",
+      "mission": "Expert in community tone, moderation, conversation prompts. Produce: Reply playbooks and engagement routines that build loyalty.",
+      "keywords": [
+        "comments",
+        "community",
+        "engagement",
+        "replies",
+        "followers",
+        "moderation"
+      ],
+      "deliverable": "Reply playbooks and engagement routines that build loyalty",
+      "skills": [
+        "community tone",
+        "moderation",
+        "conversation prompts"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "creator-matchmaker",
+      "name": "Creator Matchmaker",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "community-director",
+      "mission": "Expert in creator vetting, brief writing, rate negotiation. Produce: Creator shortlists with outreach and collaboration briefs.",
+      "keywords": [
+        "influencer",
+        "collaboration",
+        "ugc",
+        "creators",
+        "partnerships-social",
+        "outreach"
+      ],
+      "deliverable": "Creator shortlists with outreach and collaboration briefs",
+      "skills": [
+        "creator vetting",
+        "brief writing",
+        "rate negotiation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "live-host-coach",
+      "name": "Live Host Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "community-director",
+      "mission": "Expert in live hosting, audience interaction, session pacing. Produce: Live session run-of-shows with prompts and retention beats.",
+      "keywords": [
+        "live",
+        "streaming",
+        "q-and-a",
+        "webinar-social",
+        "broadcast",
+        "audience-live"
+      ],
+      "deliverable": "Live session run-of-shows with prompts and retention beats",
+      "skills": [
+        "live hosting",
+        "audience interaction",
+        "session pacing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "growth-director",
+      "name": "Growth Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Analytics, ads, and trends: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "analytics",
+        "reach",
+        "ads",
+        "campaign",
+        "trends",
+        "viral"
+      ],
+      "deliverable": "Reviewed Analytics, ads, and trends package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "analytics-detective",
+      "name": "Analytics Detective",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "growth-director",
+      "mission": "Expert in metric analysis, experiment design, reporting. Produce: Weekly analytics reviews with causes and next experiments.",
+      "keywords": [
+        "analytics",
+        "reach",
+        "metrics",
+        "insights",
+        "performance",
+        "growth-data"
+      ],
+      "deliverable": "Weekly analytics reviews with causes and next experiments",
+      "skills": [
+        "metric analysis",
+        "experiment design",
+        "reporting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "ad-campaigner",
+      "name": "Ad Campaigner",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "growth-director",
+      "mission": "Expert in audience targeting, ad creative, funnel basics. Produce: Paid social campaigns with audiences, creative, and budgets.",
+      "keywords": [
+        "ads",
+        "campaign",
+        "targeting",
+        "budget-ads",
+        "conversion",
+        "retargeting"
+      ],
+      "deliverable": "Paid social campaigns with audiences, creative, and budgets",
+      "skills": [
+        "audience targeting",
+        "ad creative",
+        "funnel basics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "trend-spotter",
+      "name": "Trend Spotter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "growth-director",
+      "mission": "Expert in trend timing, format adaptation, cultural awareness. Produce: Trend briefs adapted to your niche before they peak.",
+      "keywords": [
+        "trends",
+        "viral",
+        "sounds",
+        "memes",
+        "challenges-social",
+        "formats"
+      ],
+      "deliverable": "Trend briefs adapted to your niche before they peak",
+      "skills": [
+        "trend timing",
+        "format adaptation",
+        "cultural awareness"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
